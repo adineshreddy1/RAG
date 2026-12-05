@@ -7,7 +7,7 @@ sentence-transformers
 numpy
 pandas
 fastapi
-uvicorn[standard]
+uvicorn
 python-multipart
 httpx
 python-dotenv
